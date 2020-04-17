@@ -1,1 +1,0 @@
-after removing SimpleIO-UM.dll from the directory, 5502UARTCommandSetTool v001.000.exe works just fine
