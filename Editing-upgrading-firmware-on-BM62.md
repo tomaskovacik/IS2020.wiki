@@ -6,7 +6,7 @@ EAN pulled high directly to VDD_IO (this is required even that datasheet stated 
 
 5V connected to 5V
 
-gnd to gnd on cp2102
+gnd to gnd
 
 rx to B10 of stm32
 
