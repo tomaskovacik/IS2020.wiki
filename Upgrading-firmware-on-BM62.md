@@ -69,7 +69,7 @@ after the update, remove the jumper from P2_4, hit reset, both LEDs will light s
 
 EEPRom_tool.exe reports module as IS2064S_012_SPK02_V2.1_BETA which is probably ROM firmware, not one in flash, but this is not important.
  
-Run isUpdate.exe, select comport and memory eeprom, subtype default, hit connect.
+Run isUpdate.exe, select com port,baudrate 115200:240 and memory eeprom, subtype default, hit connect.
  
 Using the browse button in "Flash/EEPRom/MCU/AHB Access" find MCHP_DSPKv2.1.3_BM62_StandAlone
 
