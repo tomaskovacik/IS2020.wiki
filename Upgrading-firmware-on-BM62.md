@@ -78,7 +78,7 @@ hit write table
 
 ![](https://1.bp.blogspot.com/-0qapCvrhkzU/YDOtp13gnrI/AAAAAAAAX9k/vqvsIiitoXgFdjZx7OC9wJXjOcbE7mFdgCPcBGAYYCw/s705/Screenshot%2Bfrom%2B2021-02-22%2B12-49-45.png)
 
-after write  is successfull remove jumper from ENA pin and unconnect power from module, then connect it back, it will boot with both leds light up but
+after write  is successfull, remove jumper from ENA pin and unconnect power from module, then connect it back, it will boot with both leds light up but
 
 ![](https://1.bp.blogspot.com/-jX2VzTX0slU/YDOto5SZEcI/AAAAAAAAX9s/GDoCVmXIZnUfduGrUwgK7N68NDcV1NvmgCPcBGAYYCw/s2048/20210222_130612.jpg)
 
