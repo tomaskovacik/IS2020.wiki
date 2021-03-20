@@ -64,7 +64,7 @@ hit update button
 
 ![](https://1.bp.blogspot.com/-eq5d8CxgRlA/YDOtpQfCU3I/AAAAAAAAX9k/Nf7pYRq728EOllfmvfWaTyWnV2enfDo4wCPcBGAYYCw/s729/Screenshot%2Bfrom%2B2021-02-22%2B11-38-51.png)
 
-after update remove jumper from P2_4, hit reset, both leds will light solid
+after the update, remove the jumper from P2_4, hit reset, both LEDs will light solid
  
 ![](https://1.bp.blogspot.com/-aayPIIniJeM/YDOtoy8y-1I/AAAAAAAAX9g/rOQXzrWT8dMK6gNAhC6jcaAk4SnKvfCiQCPcBGAYYCw/s2048/20210222_130623.jpg)
 
