@@ -1,4 +1,3 @@
-https://github.com/tomaskovacik/IS2020/wiki/Upgrading-firmware-on-BM62
 
 ![](https://1.bp.blogspot.com/-nFGdlJ_PZyQ/YDOto6PKrzI/AAAAAAAAX8w/XckA3fFC9XM-aoXoE__kF2R7xBjh7zAgQCNcBGAsYHQ/s2011/20210222_113211.jpg)
 
@@ -68,11 +67,11 @@ after the update, remove the jumper from P2_4, hit reset, both LEDs will light s
  
 ![](https://1.bp.blogspot.com/-aayPIIniJeM/YDOtoy8y-1I/AAAAAAAAX9g/rOQXzrWT8dMK6gNAhC6jcaAk4SnKvfCiQCPcBGAYYCw/s2048/20210222_130623.jpg)
 
-EEPRom_tool.exe reports module as IS2064S_012_SPK02_V2.1_BETA which is probably ROM firmware, not one in flash, but this is not imporatant.
+EEPRom_tool.exe reports module as IS2064S_012_SPK02_V2.1_BETA which is probably ROM firmware, not one in flash, but this is not important.
  
 Run isUpdate.exe, select comport and memory eeprom, subtype default, hit connect.
  
-Using browse button in "Flash/EEPRom/MCU/AHB Access" find MCHP_DSPKv2.1.3_BM62_StandAlone
+Using the browse button in "Flash/EEPRom/MCU/AHB Access" find MCHP_DSPKv2.1.3_BM62_StandAlone
 
 hit write table
 
